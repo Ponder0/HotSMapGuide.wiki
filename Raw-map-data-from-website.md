@@ -1,7 +1,7 @@
 Sky Temple:
 
 *	1:30 – First Temple (top + mid)
-*	?? - Second Temple (bot)
+    *	?? - Second Temple (bot)
 *	Temples spawn every 2 minutes after last event ends
 
 Dragon Shire:
